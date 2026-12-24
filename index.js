@@ -12,8 +12,3 @@ function generateNumber() {
 
 
 button.addEventListener("click", generateNumber)
-
-
-
-
-
